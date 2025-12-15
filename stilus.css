@@ -1,0 +1,230 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: 'Outfit', sans-serif;
+    text-align: center;
+
+    width: 90%; 
+    max-width: 900px;
+    margin: 50px auto; 
+    background-color: #f0f0f0;
+}
+
+main{
+    display: grid;
+
+    grid-template-columns: 1fr 3fr; 
+    grid-template-areas: 
+        "h h"
+        "n n"
+        "a se"
+        "f f";
+    gap: 10px;
+
+    background-image: url(kepek/croatia.jpg); 
+    background-size: cover;
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1); 
+}
+
+main img{
+    max-width: 100%;
+    border-radius: 15px; 
+    display: block; 
+}
+
+header {
+    grid-area: h;
+    display: grid;
+    gap: 0;
+    padding: 15px; 
+    background-color: #3d9592; 
+}
+
+header h1{
+    color: rgb(230, 219, 201); 
+    text-align: center;
+    margin: 0;
+    font-size: 1.5em; 
+}
+
+
+nav {
+    grid-area: n;
+    text-align: center;
+    background-color: #246765; 
+    padding: 5px 0; 
+}
+
+nav a {
+    display: inline-block;
+    margin: 10px 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+aside {
+    grid-area: a;
+    border-radius:  20px;
+    padding: 10px;
+    margin: 0; 
+    background-color: white;
+    text-align: left; 
+    font-size: 0.9em;
+}
+
+aside a{
+    text-decoration: none;
+    background-color: rgb(170, 169, 169);
+    color: #246765; 
+    font-weight: bold; 
+}
+
+aside h2{
+    text-align: center;
+    color: black;
+    margin: 10px 0 15px 0;
+    font-size: 1.5em;
+}
+
+aside p {
+    margin: 10px 0;
+    padding: 0 5px; 
+    line-height: 1.4;
+}
+
+
+aside a:not(.current-page) {
+    display: block;
+    border-radius: 10px;
+    background-color: transparent; 
+    padding: 5px;
+    margin: 10px 0;
+}
+
+
+aside a.current-page {
+    display: block;
+    border-radius: 10px;
+    background-color: #6fb1b0; 
+    padding: 5px 0;
+    margin: 10px 0;
+    color: white; 
+    text-align: center;
+    font-weight: bold;
+}
+
+aside a img {
+    border-radius: 10px;
+}
+
+section {
+    grid-area: se;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: white;
+    text-align: left; 
+}
+
+section a{
+    text-decoration: none;
+    color: #6fb1b0;
+    background-color: rgb(235, 230, 230);
+    border-radius: 10px;
+    margin: 5px 0;
+    padding: 5px;
+}
+
+section h2{
+    color: black;
+    margin-top: 0;
+    font-size: 1.4em;
+    font-weight: 900; 
+}
+
+section .post-date {
+    color: #888;
+    font-size: 0.8em;
+    margin-bottom: 20px;
+    padding: 0;
+}
+
+section img {
+
+    border-radius: 20px; 
+    width: calc(100% + 40px); 
+    margin: 10px; 
+    height: auto;
+    object-fit: cover;
+}
+
+.highlight-box {
+    background-color: #6fb1b0; 
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+section p:last-of-type {
+    margin-bottom: 0;
+}
+
+
+footer {
+    grid-area: f;
+
+    padding: 10px;
+}
+
+
+@media (min-width: 768px) {
+    
+    body {
+        width: 80%;
+    }
+
+    main {
+
+        grid-template-columns: 1fr 3fr; 
+        grid-template-areas: 
+            "h h"
+            "n n"
+            "a se"
+            "f f";
+        gap: 10px;
+    }
+
+
+    nav {
+        display: block; 
+    }
+    nav a {
+        display: inline-block;
+        margin: 10px 20px;
+    }
+
+    aside {
+        border-radius: 0 0 0 20px;
+    }
+
+    section {
+        border-radius: 0 0 20px 0; 
+    }
+
+
+    header {
+        border-radius: 20px 20px 0 0;
+    }
+
+    footer {
+        border-radius: 0 0 20px 20px;
+    }
+}
